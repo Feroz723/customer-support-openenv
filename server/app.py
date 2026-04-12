@@ -5,6 +5,8 @@ from environment import CustomerSupportEnv
 from models import Action
 import uvicorn
 
+import utils.transport
+import utils.session
 app = FastAPI()
 env = CustomerSupportEnv()
 
